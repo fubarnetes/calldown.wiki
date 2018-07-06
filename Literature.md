@@ -1,5 +1,11 @@
 Here's a list of reading material.
 
+# OpenContainers
+
+* [Image Spec](https://github.com/opencontainers/image-spec/blob/master/spec.md)
+* [Runtime Spec](https://github.com/opencontainers/runtime-spec/blob/master/spec.md)
+* [Distribution Spec](https://github.com/opencontainers/distribution-spec/blob/master/spec.md)
+
 # Filesystems
 ## ZFS
 ### LibZFS
