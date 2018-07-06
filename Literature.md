@@ -18,6 +18,6 @@ Here's a list of reading material.
 * [`zfs-program`(1m)](https://www.freebsd.org/cgi/man.cgi?query=zfs-program&manpath=FreeBSD+11.2-stable)
 * FreeBSD Source: h`sys/cddl/contrib/opensolaris/uts/common/fs/zfs/zcp_*.c`
 
-** DevFS
+## DevFS
 
 * [`devfs`(8)](https://www.freebsd.org/cgi/man.cgi?query=devfs&sektion=8)
