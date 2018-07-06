@@ -20,4 +20,4 @@ Here's a list of reading material.
 
 ** DevFS
 
-* [´devfs´(8)](https://www.freebsd.org/cgi/man.cgi?query=devfs&sektion=8)
+* [`devfs`(8)](https://www.freebsd.org/cgi/man.cgi?query=devfs&sektion=8)
